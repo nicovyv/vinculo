@@ -186,7 +186,7 @@ El seeder también genera los registros de empresa e institución asociados a la
 
 ## Demo
 
-[Ver demostración de Vínculo](./demo_vinculo.mp4)
+[Ver demostración de Vínculo](https://drive.google.com/file/d/1McGU_XyLAnDbsOFJwgECs5AQD6ILjVJr/view?usp=sharing)
 
 ## Autoría
 
