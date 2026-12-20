@@ -175,7 +175,7 @@ Al iniciar la aplicación, `DbSeeder` crea los roles y, si no existen, usuarios 
 
 El seeder también genera los registros de empresa e institución asociados a las cuentas de prueba.
 
-> **Importante:** estas credenciales son únicamente para desarrollo y demostración. Cambiá o eliminá las credenciales y los usuarios de prueba antes de desplegar la aplicación en un entorno público. La política de contraseñas configurada actualmente también está simplificada para facilitar las pruebas.
+> **Importante:** estas credenciales son únicamente para desarrollo y demostración. La política de contraseñas configurada actualmente también está simplificada para facilitar las pruebas.
 
 ## Integraciones y consideraciones
 
@@ -183,6 +183,10 @@ El seeder también genera los registros de empresa e institución asociados a la
 - Los mapas se renderizan con **Leaflet** y utilizan teselas de OpenStreetMap.
 - Para cargar los mapas y consultar geocodificación se necesita conexión a Internet.
 - Las imágenes de las donaciones se guardan en `wwwroot/uploads/`; la base de datos conserva la ruta relativa del archivo. En un despliegue, hay que contemplar la persistencia y el respaldo de ese directorio.
+
+## Demo
+
+[Ver demostración de Vínculo](./demo_vinculo.mp4)
 
 ## Autoría
 
